@@ -51,8 +51,8 @@
 ## 📫 Contact Me
 
 Feel free to reach out via email:  
-✉️ <b>[0xCipher@fhfildeo.nl](mailto:0xCipher@fhfildeo.nl)</b>  
-🌐 Visit my website: [fhfildeo.nl](https://fhfildeo.nl)
+✉️ <b>Temporarily not visible</b>  
+🌐 Visit my website: [0xCipherShard.github.io](https://0xCipherShard.github.io)
 
 ---
 
